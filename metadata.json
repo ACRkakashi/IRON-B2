@@ -1,0 +1,6 @@
+{
+  "name": "Iron Bastion",
+  "description": "A chunky pixel-art 2D top-down roguelike boss-fight game built with PixiJS v8.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
